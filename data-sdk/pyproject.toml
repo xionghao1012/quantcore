@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "quantcore-data"
+version = "0.1.0"
+description = "QuantCore - Data source connectors"
+authors = [{ name = "QuantCore Team" }]
+license = { text = "MIT" }
+requires-python = ">=3.11"
+dependencies = [
+    "pandas>=2.0.0",
+    "psycopg2-binary>=2.9.0",
+]
+
+[tool.setuptools.packages.find]
+include = ["quantcore_data*"]
+
+[project.urls]
+Homepage = "https://github.com/your/quantcore"
+Repository = "https://github.com/your/quantcore"
